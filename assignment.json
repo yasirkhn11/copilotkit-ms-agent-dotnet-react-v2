@@ -281,10 +281,14 @@
    "child": true,
    "docPath": "generative-ui/state-rendering",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "⚠️",
+   "findings": [
+    2
+   ],
    "links": [],
-   "notes": []
+   "notes": [
+    "Issue: the agent response is rendered only inside the chat, not in the app UI (team doc)."
+   ]
   },
   {
    "id": "components",
@@ -528,9 +532,13 @@
    "child": false,
    "docPath": "shared-state/streaming",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: the backend and frontend code do not match (team doc)."
+   ],
    "links": []
   },
   {
@@ -606,10 +614,12 @@
    "child": false,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "N/A",
    "findings": [],
    "links": [],
-   "notes": []
+   "notes": [
+    "Not covered by the team doc (Microsoft-agent-framework (.NET), React Guides); status for the owner to decide."
+   ]
   },
   {
    "id": "subagents",
@@ -619,10 +629,14 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "⚠️",
+   "findings": [
+    4
+   ],
    "links": [],
-   "notes": []
+   "notes": [
+    "Issue: the agent response is rendered only inside the chat, not in the app UI (team doc)."
+   ]
   },
   {
    "id": "agent-app-context",

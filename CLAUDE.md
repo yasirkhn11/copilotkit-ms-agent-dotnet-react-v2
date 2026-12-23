@@ -25,7 +25,7 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
   - **8663**: page agents group B (.NET): generative UI
   - **8664**: page agents group C (.NET): shared state, HITL, interrupts, sub-agents
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
-- Status of every page comes from the team doc (2-shared/team-doc/team-testing-doc.docx, Microsoft-agent Harness (.NET), React).
+- Status of every page comes from the team doc (2-shared/team-doc/team-testing-doc.docx, "Microsoft-agent-framework (.NET)" > React Guides).
 - The frontend is copied from ms-agent-python/react: the React docs of both frameworks share every frontend snippet; only the agent code differs.
 - OPENAI_API_KEY: .NET user secret locally (the doc's `dotnet user-secrets set`), environment variable in CI; ASP.NET configuration reads both.
 - Env files: `frontend/.env.local` (`CPK_INTELLIGENCE_API_KEY`).

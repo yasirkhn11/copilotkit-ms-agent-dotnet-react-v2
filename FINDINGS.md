@@ -1,6 +1,6 @@
 # Findings: CopilotKit docs, Microsoft Agent Framework (.NET) + React
 
-Open doc defects for https://docs.copilotkit.ai/ms-agent-dotnet (React pages). Statuses and reasons come from the team testing doc (`team-testing-doc.docx`, section "Microsoft-agent Harness (.NET)", React); the harness builds every page verbatim.
+Open doc defects for https://docs.copilotkit.ai/ms-agent-dotnet (React pages). Statuses and reasons come from the team testing doc (`team-testing-doc.docx`, section "Microsoft-agent-framework (.NET)" > "React Guides"); the harness builds every page verbatim.
 
 Stack: `@copilotkit/react-core` / `@copilotkit/runtime` 1.90.x (npm latest in CI), `@ag-ui/client` 1.0.5 as the doc pins it, Next.js 16, React 19 · `Microsoft.Agents.AI.Hosting.AGUI.AspNetCore` 1.19.0-preview.260822.1, `Microsoft.Agents.AI.OpenAI` 1.19.0 · .NET SDK 10.0, Node 26, npm 11 · Microsoft Windows 11 · docs snapshot 2026-12-23.
 
@@ -9,6 +9,20 @@ Stack: `@copilotkit/react-core` / `@copilotkit/runtime` 1.90.x (npm latest in CI
 ### [Multimodal Attachments](https://docs.copilotkit.ai/ms-agent-dotnet/multimodal-attachments)
 
 **#1** Marked failing in the team testing doc ("Not Working"); no further detail recorded.
+
+### [State Streaming](https://docs.copilotkit.ai/ms-agent-dotnet/shared-state/streaming)
+
+**#3** The backend and frontend code do not match (team doc: the tester had to write a frontend for the backend's step-progress state).
+
+## Minor defects
+
+### [State Rendering](https://docs.copilotkit.ai/ms-agent-dotnet/generative-ui/state-rendering)
+
+**#2** The agent response is rendered only inside the chat, not in the app UI (team doc).
+
+### [Sub-Agents](https://docs.copilotkit.ai/ms-agent-dotnet/multi-agent/subagents)
+
+**#4** The agent response is rendered only inside the chat, not in the app UI (team doc).
 
 ## Minor notes
 
